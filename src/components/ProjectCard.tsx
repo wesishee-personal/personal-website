@@ -1,4 +1,5 @@
 import type { Project } from '../data/projects'
+import { ExternalLink } from './ExternalLink'
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
@@ -13,9 +14,7 @@ export function ProjectCard({ project }: { project: Project }) {
         ))}
       </ul>
       {project.link && (
-        <a href={project.link} target="_blank" rel="noreferrer">
-          View project →
-        </a>
+        <ExternalLink href={project.link}>View project →</ExternalLink>
       )}
     </article>
   )

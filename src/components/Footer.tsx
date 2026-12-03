@@ -1,3 +1,4 @@
+import { ExternalLink } from './ExternalLink'
 import { profile } from '../data/profile'
 
 export function Footer({ wide = false }: { wide?: boolean }) {
@@ -10,9 +11,9 @@ export function Footer({ wide = false }: { wide?: boolean }) {
         <ul className="footer__links">
           {profile.links.map(({ label, href }) => (
             <li key={href}>
-              <a href={href} rel="me noreferrer">
+              <ExternalLink href={href} rel="me">
                 {label}
-              </a>
+              </ExternalLink>
             </li>
           ))}
         </ul>
