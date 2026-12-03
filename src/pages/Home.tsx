@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ExperienceEntry } from '../components/ExperienceEntry'
+import { ExternalLink } from '../components/ExternalLink'
 import { Tabs, type TabItem } from '../components/Tabs'
 import { ViatutaFeature } from '../components/ViatutaFeature'
 import { education, experience } from '../data/experience'
@@ -59,9 +60,9 @@ export function Home() {
             {profile.links
               .filter(({ label }) => label === 'GitHub')
               .map(({ label, href }) => (
-                <a key={href} href={href} className="button" rel="me noreferrer">
+                <ExternalLink key={href} href={href} className="button" rel="me">
                   {label}
-                </a>
+                </ExternalLink>
               ))}
           </div>
         </section>

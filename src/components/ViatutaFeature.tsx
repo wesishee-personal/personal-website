@@ -1,3 +1,4 @@
+import { ExternalLink } from './ExternalLink'
 import { viatuta } from '../data/viatuta'
 import { ViatutaPreview } from './ViatutaPreview'
 
@@ -24,9 +25,9 @@ export function ViatutaFeature() {
         </ul>
         {viatuta.url && (
           <div className="button-row">
-            <a className="button button--accent" href={viatuta.url}>
+            <ExternalLink className="button button--accent" href={viatuta.url}>
               Open Viatuta →
-            </a>
+            </ExternalLink>
           </div>
         )}
       </div>
